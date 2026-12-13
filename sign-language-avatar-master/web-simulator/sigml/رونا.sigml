@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="رونا">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger2" palmor="d"/>
+      <location_bodyarm location="chin"/>
+      <directedmotion direction="d" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

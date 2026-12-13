@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="کراس">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfist/><hamextfingeru/><hampalmu/><hamshouldertop/><hamsymmlr/><hammoveu/><hamrepeatmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

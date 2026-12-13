@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="درد">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger2" palmor="u"/>
+      <location_bodyarm location="chest"/>
+      <directedmotion direction="i" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

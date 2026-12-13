@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="رشتہ">
+    <sign_manual>
+      <handconfig handshape="finger23" palmor="l"/>
+      <location_bodyarm location="shouldertop"/>
+      <directedmotion direction="i" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

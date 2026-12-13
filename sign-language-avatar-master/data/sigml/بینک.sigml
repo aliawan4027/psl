@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="بینک">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfist/><hamextfingeru/><hampalml/><hamshouldertop/><hamsymmlr/><hammovei/><hamsmallmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

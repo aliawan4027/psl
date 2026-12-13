@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="food">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamsymmlr/><hamflathand/><hamextfingerd/><hampalmd/><hamshouldertop/><hammoveu/><hamrepeatmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

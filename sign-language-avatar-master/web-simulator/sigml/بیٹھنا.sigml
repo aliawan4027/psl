@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="بیٹھنا">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger23" palmor="d"/>
+      <location_bodyarm location="shouldertop"/>
+      <directedmotion direction="d" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

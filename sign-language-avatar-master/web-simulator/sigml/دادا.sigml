@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="دادا">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger2345" palmor="l"/>
+      <location_bodyarm location="forehead"/>
+      <directedmotion direction="u" size="normal"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

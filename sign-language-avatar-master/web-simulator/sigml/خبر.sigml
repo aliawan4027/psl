@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="خبر">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger2/><hamextfingeru/><hampalmu/><hamshouldertop/><hamsymmlr/><hammoveo/><hamrepeatmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

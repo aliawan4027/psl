@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="moment">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger2/><hamextfingeru/><hampalmdl/><hamshouldertop/><hamnomotion/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

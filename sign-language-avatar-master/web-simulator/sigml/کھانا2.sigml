@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="کھانا2">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="flat" palmor="d"/>
+      <location_bodyarm location="chin"/>
+      <directedmotion direction="i" size="normal"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

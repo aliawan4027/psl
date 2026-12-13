@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="hospital">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamsymmlr/><hamfinger2/><hamextfingeru/><hampalmdl/><hamshouldertop/><hammovei/><hamsmallmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

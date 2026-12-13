@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="والدہ">
+    <sign_manual>
+      <handconfig handshape="finger2345" palmor="u"/>
+      <location_bodyarm location="chin"/>
+      <directedmotion direction="d" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

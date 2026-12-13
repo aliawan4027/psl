@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="clothes">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamsymmlr/><hamflathand/><hamextfingeru/><hampalml/><hamshouldertop/><hamcircle/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

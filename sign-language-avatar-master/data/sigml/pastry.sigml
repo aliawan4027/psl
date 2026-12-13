@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="pastry">
+    <sign_manual>
+      <handconfig handshape="flat" palmor="d"/>
+      <location_bodyarm location="chin"/>
+      <directedmotion direction="o" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

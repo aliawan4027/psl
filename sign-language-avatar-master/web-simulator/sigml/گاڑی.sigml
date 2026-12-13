@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="گاڑی">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="fist" palmor="dl"/>
+      <location_bodyarm location="shouldertop"/>
+      <directedmotion direction="o" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

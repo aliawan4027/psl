@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="hands">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamsymmlr/><hamflathand/><hamextfingeru/><hampalmu/><hamshouldertop/><hammoveo/><hamrepeatmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

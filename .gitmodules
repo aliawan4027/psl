@@ -1,0 +1,3 @@
+[submodule "DATASET 2"]
+    path = sign-language-avatar-master/DATASET 2
+    url = https://github.com/aliawan4027/PSL-Agentic-RAG.git

@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="uncle">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger2/><hamthumboutmod/><hamextfingeru/><hampalmdl/><hamshouldertop/><hammoved/><hamsmallmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

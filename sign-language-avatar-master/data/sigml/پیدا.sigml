@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="پیدا">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger5/><hamextfingero/><hampalmdl/><hamshouldertop/><hamsymmlr/><hammoveo/><hamrepeatmod/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="کھیلنا">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger25" palmor="l"/>
+      <location_bodyarm location="shouldertop"/>
+      <circularmotion axis="lr" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

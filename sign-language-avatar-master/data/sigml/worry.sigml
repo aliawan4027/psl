@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="worry">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger2345/><hamextfingeru/><hampalmdl/><hamshouldertop/><hamshake/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

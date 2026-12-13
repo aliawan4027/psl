@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="ran">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger23" palmor="d"/>
+      <location_bodyarm location="shouldertop"/>
+      <directedmotion direction="o" size="normal"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

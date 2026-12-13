@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="دوست">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="finger23spread" palmor="l"/>
+      <location_bodyarm location="shouldertop"/>
+      <directedmotion direction="i" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

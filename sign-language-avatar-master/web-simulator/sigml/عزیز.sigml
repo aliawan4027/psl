@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="عزیز">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamflathand/><hamextfingerd/><hampalmd/><hamshouldertop/><hamrotate/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

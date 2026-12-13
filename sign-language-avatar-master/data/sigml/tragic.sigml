@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="tragic">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="fist" palmor="d"/>
+      <location_bodyarm location="chest"/>
+      <directedmotion direction="d" size="normal"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

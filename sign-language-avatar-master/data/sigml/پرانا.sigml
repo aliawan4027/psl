@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="پرانا">
+    <sign_manual>
+      <handconfig handshape="finger2345" palmor="l"/>
+      <location_bodyarm location="chin"/>
+      <directedmotion direction="d" size="normal"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

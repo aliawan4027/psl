@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="دعا2">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="flat" palmor="l"/>
+      <location_bodyarm location="chest"/>
+      <directedmotion direction="i" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

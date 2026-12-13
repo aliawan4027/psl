@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="نارنجی">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger23/><hamextfingero/><hampalmdl/><hamshouldertop/><hamsymmlr/><hamrotate/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

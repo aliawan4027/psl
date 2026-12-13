@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="کیسے">
+    <sign_manual>
+      <handconfig handshape="flat" palmor="u"/>
+      <location_bodyarm location="shouldertop"/>
+      <circularmotion axis="lr" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

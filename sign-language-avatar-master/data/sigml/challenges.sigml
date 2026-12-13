@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="challenges">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfist/><hamextfingeru/><hampalml/><hamshouldertop/><hamsymmlr/><hamshake/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>

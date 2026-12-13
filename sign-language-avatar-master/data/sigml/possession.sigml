@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="possession">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="fist" palmor="u"/>
+      <location_bodyarm location="shouldertop"/>
+      <nomotion/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

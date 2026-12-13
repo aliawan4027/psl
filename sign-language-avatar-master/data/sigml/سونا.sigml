@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="سونا">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="flat" palmor="l"/>
+      <location_bodyarm location="shouldertop"/>
+      <nomotion/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

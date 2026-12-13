@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="دروازہ">
+    <sign_manual>
+      <handconfig handshape="flat" palmor="dl"/>
+      <location_bodyarm location="shouldertop"/>
+      <circularmotion axis="lr" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

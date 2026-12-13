@@ -1,0 +1,9 @@
+<sigml>
+  <hamgestural_sign gloss="خوبصورت">
+    <sign_manual both_hands="true" lr_symm="true">
+      <handconfig handshape="flat" palmor="l"/>
+      <location_bodyarm location="chin"/>
+      <circularmotion axis="oi" size="small"/>
+    </sign_manual>
+  </hamgestural_sign>
+</sigml>

@@ -1,0 +1,9 @@
+<sigml>
+    <hns_sign gloss="بند">
+        <hamnosys_nonmanual>
+        </hamnosys_nonmanual>
+        <hamnosys_manual>
+            <hamfinger234/><hamextfingeru/><hampalmd/><hamshouldertop/><hamcircle/>
+        </hamnosys_manual>
+    </hns_sign>
+</sigml>
